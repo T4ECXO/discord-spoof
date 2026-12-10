@@ -34,6 +34,10 @@ internal static class ActivityTest
             game = "Honkai: Star Rail";
         else if (executable.Equals("Asphalt9_Steam_x64_rtl.exe", StringComparison.OrdinalIgnoreCase))
             game = "ASPHALT LEGENDS";
+        else if (executable.Equals("FortniteClient-Win64-Shipping.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Fortnite";
+        else if (executable.Equals("ZenlessZoneZero.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Zenless Zone Zero";
         else
             return 2;
 
