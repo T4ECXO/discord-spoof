@@ -38,6 +38,16 @@ internal static class ActivityTest
             game = "Fortnite";
         else if (executable.Equals("ZenlessZoneZero.exe", StringComparison.OrdinalIgnoreCase))
             game = "Zenless Zone Zero";
+        else if (executable.Equals("PetitPlanet.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Petit Planet";
+        else if (executable.Equals("Marvel-Win64-Shipping.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Marvel Rivals";
+        else if (executable.Equals("Invokers.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Invokers: Titan Legacy";
+        else if (executable.Equals("SilverPalace.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Silver Palace";
+        else if (executable.Equals("Wuthering Waves.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Wuthering Waves";
         else
             return 2;
 

@@ -1,9 +1,10 @@
 รวมโปรแกรมทดลองกิจกรรม — 13 พฤศจิกายน 2026
 
-มีทั้งหมด 13 ตัว:
+มีทั้งหมด 18 ตัว:
 Roblox, MapleStory Classic World, Where Winds Meet, Honkai: Star Rail,
 Deadzone Rogue 2, Arknights: Endfield, Once Human, Delta Force, Firefox, FC27,
-ASPHALT LEGENDS, Fortnite และ Zenless Zone Zero
+ASPHALT LEGENDS, Fortnite, Zenless Zone Zero, Petit Planet, Marvel Rivals,
+Invokers: Titan Legacy, Silver Palace และ Wuthering Waves
 
 วิธีใช้
 1. แตก ZIP ทั้งหมด และเก็บโครงสร้างโฟลเดอร์ไว้ตามเดิม
@@ -20,6 +21,13 @@ Honkai: Star Rail: games/starrail.exe
 Deadzone Rogue 2: deadzone2steam.exe
 Arknights: Endfield: endfield.exe
 Once Human: once human/once_human.exe
+
+ชื่อไฟล์ที่ตรวจจากรายการสาธารณะของ Discord วันที่ 27 ธ.ค. 2026:
+Petit Planet: PetitPlanet.exe
+Marvel Rivals: Win64/Marvel-Win64-Shipping.exe
+Invokers: Titan Legacy: Invokers.exe
+Silver Palace: SilverPalace.exe
+Wuthering Waves: Wuthering Waves.exe
 
 Firefox และ FC27 ยังไม่มีชื่อ executable ในรายการสาธารณะ
 ไฟล์สองตัวนี้คงเป็นรุ่นทดลอง ไม่ได้ยืนยันว่าแก้ปัญหา FC27 ได้แล้ว
