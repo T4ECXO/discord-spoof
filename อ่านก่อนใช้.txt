@@ -1,6 +1,6 @@
 รวมโปรแกรมทดลองกิจกรรม — 13 พฤศจิกายน 2026
 
-มีทั้งหมด 18 ตัว:
+มีทั้งหมด 19 ตัว:
 Roblox, MapleStory Classic World, Where Winds Meet, Honkai: Star Rail,
 Deadzone Rogue 2, Arknights: Endfield, Once Human, Delta Force, Firefox, FC27,
 ASPHALT LEGENDS, Fortnite, Zenless Zone Zero, Petit Planet, Marvel Rivals,
@@ -28,6 +28,7 @@ Marvel Rivals: Win64/Marvel-Win64-Shipping.exe
 Invokers: Titan Legacy: Invokers.exe
 Silver Palace: SilverPalace.exe
 Wuthering Waves: Wuthering Waves.exe
+Stranger Than Heaven Prologue Demo: strangerthanheaven.exe
 
 Firefox และ FC27 ยังไม่มีชื่อ executable ในรายการสาธารณะ
 ไฟล์สองตัวนี้คงเป็นรุ่นทดลอง ไม่ได้ยืนยันว่าแก้ปัญหา FC27 ได้แล้ว

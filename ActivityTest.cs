@@ -18,6 +18,8 @@ internal static class ActivityTest
             game = "Deadzone Rogue 2";
         else if (executable.Equals("endfield.exe", StringComparison.OrdinalIgnoreCase))
             game = "Arknights: Endfield";
+        else if (executable.Equals("strangerthanheaven.exe", StringComparison.OrdinalIgnoreCase))
+            game = "Stranger Than Heaven Prologue Demo";
         else if (executable.Equals("FC27.exe", StringComparison.OrdinalIgnoreCase))
             game = "EA Sports FC 27";
         else if (executable.Equals("RobloxPlayerBeta.exe", StringComparison.OrdinalIgnoreCase))

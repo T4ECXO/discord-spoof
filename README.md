@@ -1,6 +1,6 @@
 # Discord Spoof
 
-A Windows Forms activity test utility with launchers for eighteen application names.
+A Windows Forms activity test utility with launchers for nineteen application names.
 The included executables are dummy processes, not the actual games or browser.
 Discord detection and quest completion are unverified.
 
@@ -28,4 +28,4 @@ The project includes launchers and small prebuilt executables for Roblox,
 MapleStory Classic World, Where Winds Meet, Honkai: Star Rail, Deadzone Rogue 2,
 Arknights: Endfield, Once Human, Delta Force, Firefox, EA Sports FC 27, ASPHALT LEGENDS,
 Fortnite, Zenless Zone Zero, Petit Planet, Marvel Rivals, Invokers: Titan Legacy,
-Silver Palace, and Wuthering Waves.
+Silver Palace, Wuthering Waves, and Stranger Than Heaven Prologue Demo.
